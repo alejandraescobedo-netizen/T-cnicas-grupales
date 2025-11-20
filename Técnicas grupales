@@ -1,0 +1,62 @@
+graph TD
+    A[1. Técnicas Grupales]
+    subgraph Fundamentos y Propósito
+        A --> B{Definición};
+        A --> C{Finalidad Implícita};
+    end
+
+    subgraph Aplicación y Estructura
+        A --> D[2. Criterios de Elección];
+        A --> E[3. Normas de Uso];
+        A --> F[4. Clasificación];
+        A --> G[5. La Observación];
+    end
+
+    %% -- DEFINICIÓN Y FINALIDAD --
+    B --> B1(Instrumentos para aumentar la eficacia);
+    B --> B2(Dinámica: Estudio de fenómenos psicosociales);
+    C --> C1(Lograr Productividad);
+    C --> C2(Obtener Gratificación Grupal);
+
+    %% -- CRITERIOS DE ELECCIÓN (7 Puntos) --
+    subgraph Criterios de Elección
+        D --> D1(Objetivos claros);
+        D --> D2(Madurez del Grupo: Nuevo/Avanzado);
+        D --> D3(Tamaño del Grupo: Interacción/Subdivisión);
+        D --> D4(Ambiente Físico y Temporal);
+        D --> D5(Medio Externo: Evitar "Efecto Boomerang");
+        D --> D6(Características de Miembros);
+        D --> D7(Capacitación del Animador);
+    end
+
+    %% -- NORMAS DE USO --
+    subgraph Normas y Requisitos
+        E --> E1(Atmósfera Democrática);
+        E --> E2(Dominar y Adaptar la Técnica);
+        E --> E3(Fomentar Cooperación);
+        E --> E4(Trabajar con Voluntariedad - No obligar);
+        E --> E5(Explicar Reglas y Objetivos);
+        E --> E6(NO Experimentar sin preparación);
+    end
+
+    %% -- CLASIFICACIÓN (4 Tipos) --
+    subgraph Clasificación por Objetivo
+        F --> F1(a) Iniciación: Integración, Confianza);
+        F --> F2(b) Producción Grupal: Tareas, Decisiones);
+        F --> F3(c) Medición y Evaluación: Logros, Funcionamiento);
+        F --> F4(d) Cohesión: Identidad, Roles);
+    end
+
+    %% -- LA OBSERVACIÓN --
+    subgraph La Observación (Técnica Esencial)
+        G --> G1(Reglas: Centrarse en Relaciones, Empatía);
+        G --> G2(Factores a Observar);
+    end
+
+    subgraph Factores a Observar
+        G2 --> H1(Animador);
+        G2 --> H2(Miembros del Grupo);
+        G2 --> H3(Dinámica del Grupo);
+        G2 --> H4(Objetivos y Cumplimiento);
+        G2 --> H5(Condiciones Físicas);
+    end
